@@ -1,0 +1,64 @@
+/* --- Gallery Section --- */
+.gallery-section {
+    padding: 60px 5%;
+    background-color: #fcfcfc;
+}
+
+.gallery-grid {
+    display: grid;
+    /* Create three columns of equal width */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-auto-rows: 250px; /* Standard height for most rows */
+    gap: 15px; /* Spacing between images */
+}
+
+.gallery-item {
+    overflow: hidden;
+    position: relative;
+}
+
+/* --- Grid Spanning Modifiers --- */
+/* Item takes up two columns */
+.gallery-item.wide {
+    grid-column: span 2;
+}
+
+/* Item takes up two rows */
+.gallery-item.tall {
+    grid-row: span 2;
+}
+
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures images fill the container without distortion */
+    display: block;
+    transition: transform 0.4s ease-in-out, filter 0.4s ease-in-out;
+}
+
+/* --- Hover Effect (Clean and Subtle) --- */
+.gallery-item:hover img {
+    transform: scale(1.05); /* Zoom in slightly */
+    filter: brightness(0.9); /* Darken slightly for emphasis */
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 900px) {
+    /* On smaller screens, make wide items only take up one column */
+    .gallery-item.wide {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 600px) {
+    /* On mobile, collapse to a single column list */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 300px; /* Make single images taller */
+    }
+    
+    .gallery-item.tall {
+        grid-row: span 1; /* Disable tall rows on mobile */
+    }
+}

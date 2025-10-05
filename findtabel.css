@@ -1,0 +1,122 @@
+/* --- Reservation Section --- */
+.reservation-section {
+    padding: 80px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fcfcfc;
+}
+
+.reservation-box {
+    max-width: 600px;
+    width: 100%;
+    background: #fff;
+    padding: 40px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.reservation-box h2 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Form Layout for Date/Time fields */
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.half-width {
+    flex: 1;
+}
+
+/* General Form Styling (reused from contact.css, but with slight tweaks) */
+.reservation-box .form-group {
+    margin-bottom: 20px;
+}
+
+.reservation-box label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.reservation-box input,
+.reservation-box select,
+.reservation-box textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+.reservation-box input:focus,
+.reservation-box select:focus,
+.reservation-box textarea:focus {
+    border-color: #555;
+    outline: none;
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    font-size: 18px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+    margin-top: 30px;
+}
+
+.btn-submit:hover {
+    background-color: #555;
+}
+
+/* --- Confirmation Message Styling --- */
+.confirmation-hidden {
+    display: none;
+}
+
+#confirmationMessage {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #e6f7e6; /* Light green background */
+    border: 1px solid #b3e3b3;
+    color: #2e6d2e; /* Dark green text */
+    margin-top: 30px;
+}
+
+#confirmationMessage i {
+    font-size: 40px;
+    color: #4CAF50; /* Green checkmark */
+    margin-bottom: 15px;
+}
+
+#confirmationMessage h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+#confirmationMessage p {
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.small-text {
+    font-size: 14px;
+    margin-top: 15px;
+    padding-top: 5px;
+    border-top: 1px dashed #d5d5d5;
+}

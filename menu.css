@@ -1,0 +1,80 @@
+/* --- Menu Section Layout --- */
+.menu-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 10%;
+    gap: 80px;
+}
+
+.menu-column {
+    flex: 1; /* Both columns take equal space */
+}
+
+/* Add a subtle line to visually separate the columns */
+.left-column {
+    border-right: 1px solid #eee; 
+    padding-right: 40px;
+}
+
+.right-column {
+    padding-left: 40px;
+}
+
+/* --- Menu Categories --- */
+.menu-category {
+    margin-bottom: 60px;
+}
+
+.menu-category h2 {
+    font-family: 'Georgia', serif; 
+    font-size: 36px;
+    color: #444;
+    margin-bottom: 30px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #333; /* Strong line under the category title */
+    letter-spacing: 1px;
+}
+
+/* --- Individual Menu Item --- */
+.menu-item {
+    margin-bottom: 30px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Align name and price nicely */
+    margin-bottom: 5px;
+    padding-bottom: 3px;
+    border-bottom: 1px dotted #ccc; /* Dotted line to connect name and price */
+}
+
+.item-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    font-family: 'Playfair Display', serif; /* Use the heading font for emphasis */
+}
+
+.item-price {
+    font-size: 18px;
+    font-weight: normal;
+    color: #555;
+}
+
+.item-description {
+    font-size: 15px;
+    color: #777;
+    margin-top: 5px;
+}
+
+/* (V) for Vegetarian/Vegan notation could be styled here if needed */
+.item-name .v-tag {
+    font-size: 12px;
+    font-weight: normal;
+    color: green;
+    border: 1px solid green;
+    padding: 1px 4px;
+    margin-left: 5px;
+    border-radius: 3px;
+}

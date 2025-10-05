@@ -1,0 +1,196 @@
+/* Basic Reset and Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif; /* A classic, elegant font */
+    line-height: 1.6;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif; /* A more decorative font for headings */
+    font-weight: 400;
+}
+
+/* --- Header/Navigation --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 300;
+}
+
+.logo strong {
+    font-weight: bold;
+    color: #555; /* Subtle color change */
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li {
+    margin: 0 15px;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.main-nav ul li a:hover {
+    color: #888;
+}
+
+.social-icons a {
+    color: #333;
+    margin-left: 15px;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #888;
+}
+
+
+/* --- Hero Section --- */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Full viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* This uses a dark background and a gradient overlay to mimic the image look */
+    background: url('https://via.placeholder.com/1920x1080/444444/FFFFFF?text=Dining+Scene+Background') no-repeat center center/cover;
+    color: white;
+    padding-top: 70px; /* Offset for fixed header */
+}
+
+/* Dark overlay effect */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* Darker overlay */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.subtitle {
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.divider {
+    width: 50px;
+    height: 1px;
+    background-color: white;
+    border: none;
+    margin: 10px auto 30px;
+}
+
+.hero-content h1 {
+    font-size: 72px;
+    margin-bottom: 40px;
+    line-height: 1.1;
+}
+
+/* Call-to-Action Button */
+.btn-primary {
+    display: inline-block;
+    padding: 15px 35px;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 2px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+/* --- About/Story Section --- */
+.story-section {
+    display: flex;
+    padding: 100px 10%;
+    gap: 50px;
+    align-items: center;
+    background-color: #fcfcfc;
+}
+
+.story-text {
+    flex: 1;
+    max-width: 50%;
+}
+
+.story-text h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.story-text p {
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: #555;
+}
+
+.story-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 50%;
+}
+
+.image-placeholder {
+    width: 450px; /* Adjust size as needed */
+    height: 450px;
+    background: url('https://via.placeholder.com/450/eeeeee/333333?text=Fresh+Salad') no-repeat center center/cover;
+    border-radius: 50%; /* Makes it circular like the design */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Footer --- */
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    font-size: 12px;
+}
